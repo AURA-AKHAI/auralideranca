@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Método NERVUS - Transforme sua liderança em 4 semanas. De reativo a inspirador com clareza e presença. Garantia de 7 dias.">
+  <title>Método NERVUS | Liderança Consciente e Performance Energética</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==================== VARIÁVEIS CSS ==================== */
+    :root {
+      --color-primary: #1A3A52;
+      --color-secondary: #4A7C59;
+      --color-accent: #C85A3A;
+      --color-light: #F8F9FA;
+      --color-dark: #2C3E50;
+      --color-turquoise: #1ABC9C;
+      
+      --font-headline: 'Poppins', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-weight-regular: 400;
+      --font-weight-medium: 500;
+      --font-weight-semibold: 600;
+      --font-weight-bold: 700;
+      
+      --size-h1: 48px;
+      --size-h2: 36px;
+      --size-h3: 28px;
+      --size-body: 16px;
+      --size-small: 14px;
+      
+      --spacing-xs: 8px;
+      --spacing-sm: 16px;
+      --spacing-md: 24px;
+      --spacing-lg: 32px;
+      --spacing-xl: 48px;
+      --spacing-xxl: 60px;
+      --spacing-section: 80px;
+      
+      --shadow-sm: 0 2px 8px rgba(26, 58, 82, 0.08);
+      --shadow-md: 0 8px 24px rgba(26, 58, 82, 0.12);
+      --shadow-lg: 0 12px 32px rgba(26, 58, 82, 0.15);
+      --shadow-accent: 0 8px 24px rgba(200, 90, 58, 0.2);
+      
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-full: 50%;
+      
+      --transition-fast: 200ms ease-out;
+      --transition-normal: 300ms ease-out;
+      --transition-slow: 500ms ease-out;
+    }
+
+    /* ==================== RESET E BASE ==================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--size-body);
+      line-height: 1.6;
+      color: var(--color-dark);
+      background-color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* ==================== TIPOGRAFIA ==================== */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-headline);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.2;
+      margin-bottom: var(--spacing-md);
+    }
+
+    h1 { font-size: var(--size-h1); }
+    h2 { font-size: var(--size-h2); }
+    h3 { font-size: var(--size-h3); }
+
+    p {
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--color-accent);
+      text-decoration: none;
+      transition: color var(--transition-fast);
+    }
+
+    a:hover {
+      color: #B84A2A;
+    }
+
+    /* ==================== LAYOUT GLOBAL ==================== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 var(--spacing-lg);
+    }
+
+    .container--narrow {
+      max-width: 800px;
+    }
+
+    section {
+      padding: var(--spacing-section) 0;
+    }
+
+    .section__title {
+      text-align: center;
+      color: var(--color-primary);
+      margin-bottom: var(--spacing-lg);
+      font-size: var(--size-h2);
+    }
+
+    .section__subtitle {
+      text-align: center;
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-xl);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ==================== BOTÕES ==================== */
+    .cta-button {
+      display: inline-block;
+      padding: var(--spacing-sm) var(--spacing-lg);
+      font-family: var(--font-headline);
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-body);
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .cta-button--primary {
+      background-color: var(--color-accent);
+      color: #ffffff;
+      box-shadow: var(--shadow-accent);
+    }
+
+    .cta-button--primary:hover {
+      background-color: #B84A2A;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(200, 90, 58, 0.3);
+    }
+
+    .cta-button--secondary {
+      background-color: transparent;
+      border: 2px solid var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .cta-button--secondary:hover {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .cta-button--large {
+      padding: 20px 48px;
+      font-size: 18px;
+    }
+
+    /* ==================== HERO SECTION ==================== */
+    .hero {
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-turquoise) 100%);
+      color: #ffffff;
+      padding: 100px var(--spacing-lg) 60px;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background-color: rgba(74, 124, 89, 0.1);
+      border-radius: 50%;
+      top: -100px;
+      right: -100px;
+      z-index: 0;
+    }
+
+    .hero__container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-xl);
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__content {
+      z-index: 2;
+    }
+
+    .hero__title {
+      font-size: var(--size-h1);
+      font-weight: var(--font-weight-bold);
+      margin-bottom: var(--spacing-lg);
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .hero__subheadline {
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .hero__subheadline--secondary {
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .hero__cta-subtitle {
+      font-size: var(--size-small);
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: var(--spacing-sm);
+    }
+
+    .hero__image {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* ==================== PROBLEM SECTION ==================== */
+    .problem {
+      background-color: var(--color-light);
+    }
+
+    .problem__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-lg);
+    }
+
+    .pain-card {
+      background-color: #ffffff;
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      transition: all var(--transition-normal);
+      border-left: 4px solid var(--color-accent);
+    }
+
+    .pain-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .pain-card__icon {
+      font-size: 40px;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .pain-card__title {
+      color: var(--color-primary);
+      font-size: var(--size-h3);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .pain-card__description {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      line-height: 1.8;
+    }
+
+    /* ==================== SOLUTION SECTION ==================== */
+    .solution {
+      background-color: #ffffff;
+    }
+
+    .pillars__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--spacing-lg);
+    }
+
+    .pillar-card {
+      background: linear-gradient(135deg, rgba(74, 124, 89, 0.05) 0%, rgba(26, 188, 156, 0.05) 100%);
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      border: 2px solid rgba(74, 124, 89, 0.2);
+      text-align: center;
+      transition: all var(--transition-normal);
+    }
+
+    .pillar-card:hover {
+      border-color: var(--color-secondary);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .pillar-card__icon {
+      font-size: 48px;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .pillar-card__title {
+      color: var(--color-primary);
+      font-size: var(--size-h3);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .pillar-card__description {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      line-height: 1.8;
+    }
+
+    /* ==================== VALUE STACK SECTION ==================== */
+    .value-stack {
+      background-color: var(--color-light);
+    }
+
+    .value-cards__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: var(--spacing-lg);
+    }
+
+    .value-card {
+      background-color: #ffffff;
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      transition: all var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .value-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .value-card--highlighted {
+      border: 2px solid var(--color-accent);
+      background: linear-gradient(135deg, #ffffff 0%, rgba(74, 124, 89, 0.03) 100%);
+      box-shadow: var(--shadow-accent);
+    }
+
+    .value-card--highlighted:hover {
+      box-shadow: 0 12px 40px rgba(200, 90, 58, 0.25);
+    }
+
+    .value-card--premium {
+      border: 2px solid var(--color-accent);
+      background: linear-gradient(135deg, #ffffff 0%, rgba(200, 90, 58, 0.05) 100%);
+    }
+
+    .value-card__badge {
+      position: absolute;
+      top: -12px;
+      left: 20px;
+      background-color: var(--color-accent);
+      color: #ffffff;
+      padding: var(--spacing-xs) var(--spacing-sm);
+      border-radius: 20px;
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-small);
+      animation: pulse 2s infinite;
+    }
+
+    .value-card__title {
+      color: var(--color-primary);
+      font-size: var(--size-h3);
+      margin-bottom: var(--spacing-sm);
+      margin-top: var(--spacing-md);
+    }
+
+    .value-card__duration {
+      color: var(--color-accent);
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-xs);
+    }
+
+    .value-card__frequency {
+      color: var(--color-dark);
+      font-size: var(--size-small);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .value-card__benefits {
+      margin-bottom: var(--spacing-lg);
+      flex-grow: 1;
+    }
+
+    .value-card__benefits-title {
+      color: var(--color-primary);
+      font-size: var(--size-body);
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .value-card__list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .value-card__list li {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-sm);
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .value-card__list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--color-secondary);
+      font-weight: bold;
+    }
+
+    .value-card__certification {
+      color: var(--color-secondary);
+      font-size: var(--size-small);
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .value-card__investment {
+      color: var(--color-accent);
+      font-weight: var(--font-weight-bold);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .value-card .cta-button {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* ==================== SOCIAL PROOF SECTION ==================== */
+    .social-proof {
+      background-color: #ffffff;
+    }
+
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-lg);
+    }
+
+    .testimonial-card {
+      background-color: #ffffff;
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      transition: all var(--transition-normal);
+      text-align: center;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .testimonial-card__photo {
+      margin-bottom: var(--spacing-md);
+    }
+
+    .testimonial-card__img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--color-secondary);
+      margin: 0 auto;
+    }
+
+    .testimonial-card__quote {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      font-style: italic;
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+    }
+
+    .testimonial-card__name {
+      color: var(--color-primary);
+      font-weight: var(--font-weight-bold);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-xs);
+    }
+
+    .testimonial-card__role {
+      color: var(--color-dark);
+      font-size: var(--size-small);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .testimonial-card__result {
+      color: var(--color-accent);
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-small);
+    }
+
+    /* ==================== FAQ SECTION ==================== */
+    .faq {
+      background-color: var(--color-light);
+    }
+
+    .faq__items {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-md);
+    }
+
+    .faq-item {
+      background-color: #ffffff;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .faq-item__question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--spacing-lg);
+      cursor: pointer;
+      background-color: #ffffff;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-headline);
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-body);
+      color: var(--color-primary);
+      transition: all var(--transition-fast);
+    }
+
+    .faq-item__question:hover {
+      background-color: var(--color-light);
+      color: var(--color-accent);
+    }
+
+    .faq-item__question::after {
+      content: '▼';
+      font-size: 12px;
+      transition: transform var(--transition-normal);
+    }
+
+    .faq-item[open] .faq-item__question::after {
+      transform: rotate(180deg);
+    }
+
+    .faq-item__answer {
+      padding: 0 var(--spacing-lg) var(--spacing-lg);
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      line-height: 1.8;
+    }
+
+    .faq-item__answer p {
+      margin-bottom: var(--spacing-md);
+    }
+
+    /* ==================== GUARANTEE SECTION ==================== */
+    .guarantee {
+      background-color: #ffffff;
+    }
+
+    .guarantee__content {
+      text-align: center;
+    }
+
+    .guarantee__icon {
+      font-size: 64px;
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .guarantee__title {
+      color: var(--color-primary);
+      font-size: var(--size-h2);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .guarantee__text {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+    }
+
+    .guarantee__steps {
+      background-color: var(--color-light);
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      margin: var(--spacing-xl) 0;
+    }
+
+    .guarantee__steps-title {
+      color: var(--color-primary);
+      font-size: var(--size-h3);
+      margin-bottom: var(--spacing-md);
+    }
+
+    .guarantee__list {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      display: inline-block;
+    }
+
+    .guarantee__list li {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-sm);
+      padding-left: 30px;
+      position: relative;
+    }
+
+    .guarantee__list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--color-secondary);
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .guarantee__closing {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-top: var(--spacing-lg);
+    }
+
+    /* ==================== URGENCY SECTION ==================== */
+    .urgency {
+      background-color: var(--color-light);
+      text-align: center;
+    }
+
+    .urgency__title {
+      color: var(--color-primary);
+      font-size: var(--size-h2);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .urgency__text {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+    }
+
+    .urgency__dates {
+      background-color: #ffffff;
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-md);
+      margin: var(--spacing-xl) 0;
+      box-shadow: var(--shadow-md);
+    }
+
+    .urgency__dates p {
+      color: var(--color-dark);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .urgency__badge {
+      background-color: var(--color-accent);
+      color: #ffffff;
+      padding: var(--spacing-xs) var(--spacing-sm);
+      border-radius: 20px;
+      font-weight: var(--font-weight-bold);
+      animation: pulse 2s infinite;
+    }
+
+    .urgency__warning {
+      color: var(--color-accent);
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--size-body);
+      margin-top: var(--spacing-lg);
+    }
+
+    /* ==================== FINAL CTA SECTION ==================== */
+    .final-cta {
+      background: linear-gradient(135deg, var(--color-primary) 0%, rgba(26, 58, 82, 0.9) 100%);
+      color: #ffffff;
+      padding: var(--spacing-xxl) var(--spacing-lg);
+      text-align: center;
+    }
+
+    .final-cta__title {
+      color: #ffffff;
+      font-size: var(--size-h2);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .final-cta__text {
+      color: rgba(255, 255, 255, 0.95);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.8;
+    }
+
+    .final-cta__highlight {
+      color: #ffffff;
+      font-size: var(--size-h3);
+      margin: var(--spacing-lg) 0;
+      font-weight: var(--font-weight-bold);
+    }
+
+    .final-cta__promise {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: var(--size-body);
+      margin-bottom: var(--spacing-xl);
+      font-weight: var(--font-weight-semibold);
+    }
+
+    .final-cta .cta-button {
+      margin: var(--spacing-lg) auto;
+    }
+
+    .final-cta__subtext {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: var(--size-small);
+      margin-top: var(--spacing-md);
+    }
+
+    .final-cta__guarantee {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: var(--size-small);
+      margin-top: var(--spacing-sm);
+    }
+
+    .final-cta__scarcity {
+      color: var(--color-accent);
+      font-weight: var(--font-weight-bold);
+      font-size: var(--size-small);
+      margin-top: var(--spacing-sm);
+    }
+
+    /* ==================== FOOTER ==================== */
+    .footer {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      padding: var(--spacing-xxl) var(--spacing-lg);
+    }
+
+    .footer__content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--spacing-xl);
+      margin-bottom: var(--spacing-xl);
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .footer__section {
+      flex: 1;
+    }
+
+    .footer__title {
+      color: #ffffff;
+      font-size: var(--size-h3);
+      margin-bottom: var(--spacing-md);
+      font-family: var(--font-headline);
+    }
+
+    .footer__description {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: var(--size-body);
+      line-height: 1.8;
+    }
+
+    .footer__list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer__list li {
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .footer__list a {
+      color: rgba(255, 255, 255, 0.85);
+      transition: color var(--transition-fast);
+    }
+
+    .footer__list a:hover {
+      color: var(--color-accent);
+    }
+
+    .footer__bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: var(--spacing-lg);
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer__copyright {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: var(--size-small);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .footer__privacy-notice {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: var(--size-small);
+    }
+
+    /* ==================== ANIMAÇÕES ==================== */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .pain-card,
+    .pillar-card,
+    .value-card,
+    .testimonial-card {
+      animation: fadeIn 0.6s ease-out forwards;
+      opacity: 0;
+    }
+
+    .pain-card:nth-child(1) { animation-delay: 0.1s; }
+    .pain-card:nth-child(2) { animation-delay: 0.2s; }
+    .pain-card:nth-child(3) { animation-delay: 0.3s; }
+    .pain-card:nth-child(4) { animation-delay: 0.4s; }
+    .pain-card:nth-child(5) { animation-delay: 0.5s; }
+
+    .pillar-card:nth-child(1) { animation-delay: 0.1s; }
+    .pillar-card:nth-child(2) { animation-delay: 0.2s; }
+    .pillar-card:nth-child(3) { animation-delay: 0.3s; }
+    .pillar-card:nth-child(4) { animation-delay: 0.4s; }
+
+    .value-card:nth-child(1) { animation-delay: 0.1s; }
+    .value-card:nth-child(2) { animation-delay: 0.2s; }
+    .value-card:nth-child(3) { animation-delay: 0.3s; }
+    .value-card:nth-child(4) { animation-delay: 0.4s; }
+    .value-card:nth-child(5) { animation-delay: 0.5s; }
+
+    .testimonial-card:nth-child(1) { animation-delay: 0.1s; }
+    .testimonial-card:nth-child(2) { animation-delay: 0.2s; }
+    .testimonial-card:nth-child(3) { animation-delay: 0.3s; }
+    .testimonial-card:nth-child(4) { animation-delay: 0.4s; }
+    .testimonial-card:nth-child(5) { animation-delay: 0.5s; }
+    .testimonial-card:nth-child(6) { animation-delay: 0.6s; }
+
+    /* ==================== RESPONSIVIDADE ==================== */
+    @media (max-width: 1024px) {
+      :root {
+        --size-h1: 40px;
+        --size-h2: 32px;
+        --size-h3: 24px;
+        --spacing-section: 60px;
+      }
+      
+      .hero__container {
+        grid-template-columns: 1fr;
+      }
+      
+      .value-cards__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .testimonials__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --size-h1: 32px;
+        --size-h2: 24px;
+        --size-h3: 20px;
+        --size-body: 15px;
+        --size-small: 13px;
+        --spacing-lg: 24px;
+        --spacing-xl: 32px;
+        --spacing-section: 40px;
+      }
+      
+      .container {
+        padding: 0 var(--spacing-md);
+      }
+      
+      .hero {
+        padding: 60px var(--spacing-md) 40px;
+        min-height: auto;
+      }
+      
+      .hero__container {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+      }
+      
+      .hero::before {
+        width: 200px;
+        height: 200px;
+        top: -50px;
+        right: -50px;
+      }
+      
+      .problem__grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .pillars__grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .value-cards__grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .testimonials__grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .cta-button {
+        width: 100%;
+        padding: 14px 24px;
+      }
+      
+      .cta-button--large {
+        padding: 16px 32px;
+        font-size: 16px;
+      }
+      
+      .footer__content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+      }
+      
+      .final-cta {
+        padding: var(--spacing-xl) var(--spacing-md);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="hero">
+    <div class="hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Transforme Sua Liderança em 4 Semanas — De Reativo a Inspirador, Com Clareza e Presença Que Seus Liderados Sentem
+        </h1>
+        
+        <p class="hero__subheadline">
+          Você toma decisões ruins sob pressão. Sente-se vazio apesar do sucesso. E sabe que coaching tradicional e terapia convencional não funcionam para você.
+        </p>
+        
+        <p class="hero__subheadline hero__subheadline--secondary">
+          O Método NERVUS é diferente. Não é genérico. É uma transformação biológica que começa no seu corpo e ressignifica sua liderança.
+        </p>
+        
+        <a href="#diagnostic-session" class="cta-button cta-button--primary">
+          AGENDAR SESSÃO DIAGNÓSTICA GRATUITA
+        </a>
+        <p class="hero__cta-subtitle">Descubra qual trilha é perfeita para você — sem compromisso</p>
+      </div>
+      
+      <div class="hero__image">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=600&fit=crop" alt="Líder com presença executiva" class="hero__img">
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PROBLEM SECTION ==================== -->
+  <section class="problem">
+    <div class="container">
+      <h2 class="section__title">A Dor Silenciosa do Líder de Alto Impacto</h2>
+      <p class="section__subtitle">Você conquistou tudo. Mas há um vazio que nenhum resultado financeiro preenche.</p>
+      
+      <div class="problem__grid">
+        <article class="pain-card">
+          <div class="pain-card__icon">⚡</div>
+          <h3 class="pain-card__title">Você toma decisões ruins sob pressão</h3>
+          <p class="pain-card__description">Seu amígdala sequestra seu cérebro. Você reage em vez de responder. E depois, quando a adrenalina passa, percebe que cometeu um erro que custou caro.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-card__icon">🌑</div>
+          <h3 class="pain-card__title">Sente-se vazio existencialmente apesar do sucesso</h3>
+          <p class="pain-card__description">Você ganhou. Mas ganhou o quê, exatamente? Seu propósito se perdeu no caminho. Você lidera, mas não inspira.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-card__icon">🔥</div>
+          <h3 class="pain-card__title">Seu estresse é crônico — você não consegue desligar</h3>
+          <p class="pain-card__description">Seu corpo está em estado de alerta permanente. Cortisol elevado. Sono ruim. Energia drenada. Você trabalha 14 horas por dia, mas produz como se trabalhasse 6.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-card__icon">❌</div>
+          <h3 class="pain-card__title">Você já tentou coaching e terapia — nada mudou</h3>
+          <p class="pain-card__description">Coaching tradicional é superficial. Terapia convencional é lenta. Ambas ignoram que sua biologia está sequestrada pelo stress.</p>
+        </article>
+
+        <article class="pain-card">
+          <div class="pain-card__icon">👤</div>
+          <h3 class="pain-card__title">Sua presença executiva não inspira — ela apenas comanda</h3>
+          <p class="pain-card__description">Você entra na sala e as pessoas obedecem. Mas não o seguem. Não acreditam em você. Não se sentem seguras ao seu lado.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOLUTION SECTION ==================== -->
+  <section class="solution">
+    <div class="container">
+      <h2 class="section__title">O Método NERVUS: Transformação Que Começa No Corpo, Não Na Mente</h2>
+      <p class="section__subtitle">Regulação biológica + Neurociência + Liderança Consciente</p>
+      
+      <div class="pillars__grid">
+        <article class="pillar-card">
+          <div class="pillar-card__icon">🫁</div>
+          <h3 class="pillar-card__title">Respiração Consciente</h3>
+          <p class="pillar-card__description">Sua respiração é o controle remoto do seu sistema nervoso. Ensinamos técnicas que ativam seu vagus em segundos.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__icon">❤️</div>
+          <h3 class="pillar-card__title">Regulação Emocional</h3>
+          <p class="pillar-card__description">Você não elimina emoções — você as governa. Reconheça seu padrão emocional e transforme-o em clareza.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__icon">🧠</div>
+          <h3 class="pillar-card__title">Clareza Mental</h3>
+          <p class="pillar-card__description">Sem estresse bloqueando seu prefrontal, você recupera a capacidade de pensar estrategicamente.</p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-card__icon">⚡</div>
+          <h3 class="pillar-card__title">Performance Energética</h3>
+          <p class="pillar-card__description">Você não trabalha mais horas — você trabalha com energia otimizada. Produtividade sem exaustão.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VALUE STACK SECTION ==================== -->
+  <section class="value-stack">
+    <div class="container">
+      <h2 class="section__title">Escolha Sua Trilha de Transformação</h2>
+      
+      <div class="value-cards__grid">
+        <article class="value-card">
+          <h3 class="value-card__title">NERVUS ESSENTIALS</h3>
+          <p class="value-card__duration">4 semanas</p>
+          <p class="value-card__frequency">1 sessão por semana</p>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">Resultado Esperado:</h4>
+            <ul class="value-card__list">
+              <li>Liderar com clareza e presença em 4 semanas</li>
+              <li>Redução imediata do estresse</li>
+              <li>Primeiras mudanças na presença executiva</li>
+              <li>Fundamentos sólidos para continuar</li>
+            </ul>
+          </div>
+          
+          <p class="value-card__certification">Certificado de Iniciação em Liderança Consciente</p>
+          <p class="value-card__investment">Investimento: Acessível</p>
+          
+          <a href="#diagnostic-session" class="cta-button cta-button--secondary">COMEÇAR COM ESSENTIALS</a>
+        </article>
+
+        <article class="value-card">
+          <h3 class="value-card__title">NERVUS ADVANCED</h3>
+          <p class="value-card__duration">8 semanas</p>
+          <p class="value-card__frequency">2 sessões por semana</p>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">Resultado Esperado:</h4>
+            <ul class="value-card__list">
+              <li>Reduzir estresse em 60% em 30 dias</li>
+              <li>Estabilidade emocional profunda</li>
+              <li>Produtividade sem exaustão</li>
+              <li>Transformação visível na equipe</li>
+            </ul>
+          </div>
+          
+          <p class="value-card__certification">Certificado de Praticante do Método NERVUS</p>
+          <p class="value-card__investment">Investimento: Intermediário</p>
+          
+          <a href="#diagnostic-session" class="cta-button cta-button--secondary">ESCOLHER ADVANCED</a>
+        </article>
+
+        <article class="value-card value-card--highlighted">
+          <div class="value-card__badge">⭐ MAIS PROCURADO</div>
+          <h3 class="value-card__title">NERVUS MASTERY</h3>
+          <p class="value-card__duration">12 semanas + 3 meses mentoria</p>
+          <p class="value-card__frequency">3 sessões por semana</p>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">Resultado Esperado:</h4>
+            <ul class="value-card__list">
+              <li>Domínio total do Método NERVUS</li>
+              <li>Transformação completa de sua biologia</li>
+              <li>Capacidade de transformar sua organização</li>
+              <li>Pathway para Facilitador Certificado</li>
+            </ul>
+          </div>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">Diferenciais Premium:</h4>
+            <ul class="value-card__list">
+              <li>Mapeamento Neuro-Energético Completo</li>
+              <li>Sessões Individuais Semanais</li>
+              <li>Masterclasses Privadas</li>
+              <li>Grupo Exclusivo (máx. 8 líderes)</li>
+              <li>Mentoria de Consolidação 3 meses</li>
+              <li>Suporte 24/7 via WhatsApp</li>
+            </ul>
+          </div>
+          
+          <p class="value-card__certification">Certificado de Especialista em Liderança Consciente</p>
+          <p class="value-card__investment">Investimento: Premium</p>
+          
+          <a href="#diagnostic-session" class="cta-button cta-button--primary">GARANTIR VAGA NO MASTERY</a>
+        </article>
+
+        <article class="value-card">
+          <div class="value-card__badge">🎤 CORPORATIVO</div>
+          <h3 class="value-card__title">PALESTRAS E WORKSHOPS</h3>
+          <p class="value-card__duration">4 horas a 2 dias</p>
+          <p class="value-card__frequency">Presencial ou Híbrido</p>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">Incluso:</h4>
+            <ul class="value-card__list">
+              <li>Palestra Inspiradora com live demo</li>
+              <li>Workshop Prático em grupo</li>
+              <li>Mapeamento de Desafios</li>
+              <li>Guia de Implementação</li>
+            </ul>
+          </div>
+          
+          <p class="value-card__investment">R$ 15.000 a R$ 35.000</p>
+          
+          <a href="#diagnostic-session" class="cta-button cta-button--secondary">SOLICITAR PROPOSTA</a>
+        </article>
+
+        <article class="value-card value-card--premium">
+          <div class="value-card__badge">✈️ PREMIUM</div>
+          <h3 class="value-card__title">PACOTE ON FLIGHT</h3>
+          <p class="value-card__duration">5 dias intensivos</p>
+          <p class="value-card__frequency">3 sessões por dia</p>
+          
+          <div class="value-card__benefits">
+            <h4 class="value-card__benefits-title">100% Incluído:</h4>
+            <ul class="value-card__list">
+              <li>Passagem aérea (ida e volta)</li>
+              <li>Hospedagem 4-5 estrelas</li>
+              <li>Alimentação completa</li>
+              <li>15 sessões de mentoria intensiva</li>
+              <li>Experiências transformadoras</li>
+              <li>6-12 meses mentoria pós-programa</li>
+            </ul>
+          </div>
+          
+          <p class="value-card__investment">R$ 65.000 a R$ 85.000</p>
+          
+          <a href="#diagnostic-session" class="cta-button cta-button--primary">GARANTIR VAGA ON FLIGHT</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOCIAL PROOF SECTION ==================== -->
+  <section class="social-proof">
+    <div class="container">
+      <h2 class="section__title">Líderes Como Você Já Transformaram Suas Vidas</h2>
+      
+      <div class="testimonials__grid">
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" alt="Carlos M." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "Em 30 dias, meu estresse caiu 65%. Minha equipe notou a diferença na primeira semana. Isso não é coaching — é uma reconstrução biológica."
+          </p>
+          <p class="testimonial-card__name">Carlos M.</p>
+          <p class="testimonial-card__role">CEO de Tech, São Paulo</p>
+          <p class="testimonial-card__result">✓ 65% redução de estresse | 30 dias</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="Fernanda L." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "Tentei terapia, coaching, meditação. Nada funcionou. O Método NERVUS foi diferente porque atacou o problema na raiz."
+          </p>
+          <p class="testimonial-card__name">Fernanda L.</p>
+          <p class="testimonial-card__role">Diretora Executiva, Rio de Janeiro</p>
+          <p class="testimonial-card__result">✓ Clareza mental restaurada | 6 semanas</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop" alt="Roberto S." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "Minha liderança era baseada em comando. Agora é baseada em inspiração. A cultura da minha organização mudou porque EU mudei biologicamente."
+          </p>
+          <p class="testimonial-card__name">Roberto S.</p>
+          <p class="testimonial-card__role">Presidente, Belo Horizonte</p>
+          <p class="testimonial-card__result">✓ Transformação de presença | 12 semanas</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" alt="Patricia O." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "Eu era reativo. Qualquer pressão me derrubava. Agora eu sou estratégico. É como se tivesse recuperado uma parte de mim que estava perdida."
+          </p>
+          <p class="testimonial-card__name">Patricia O.</p>
+          <p class="testimonial-card__role">COO, Curitiba</p>
+          <p class="testimonial-card__result">✓ Reatividade → Estratégia | 8 semanas</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" alt="Marcelo T." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "O vazio existencial que sentia desapareceu. Reconectei com meu propósito. Agora minha liderança tem alma, não apenas resultado."
+          </p>
+          <p class="testimonial-card__name">Marcelo T.</p>
+          <p class="testimonial-card__role">Empresário, Brasília</p>
+          <p class="testimonial-card__result">✓ Propósito restaurado | 12 semanas</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-card__photo">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="Juliana R." class="testimonial-card__img">
+          </div>
+          <p class="testimonial-card__quote">
+            "A garantia de 7 dias me deu confiança para tentar. Mas no primeiro dia já senti a diferença. Meu corpo relaxou de um jeito que nunca tinha relaxado."
+          </p>
+          <p class="testimonial-card__name">Juliana R.</p>
+          <p class="testimonial-card__role">Executiva, São Paulo</p>
+          <p class="testimonial-card__result">✓ Relaxamento imediato | Dia 1</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ SECTION ==================== -->
+  <section class="faq">
+    <div class="container container--narrow">
+      <h2 class="section__title">Perguntas Frequentes</h2>
+      
+      <div class="faq__items">
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Isso é só mais um coaching genérico?
+          </summary>
+          <div class="faq-item__answer">
+            <p>Não. Coaching tradicional trabalha com comportamento e mindset. O Método NERVUS trabalha com sua biologia. Enquanto coaching tenta "pensar melhor", nós regulamos seu sistema nervoso para que você POSSA pensar melhor.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Não tenho tempo para isso. Minha agenda é impossível.
+          </summary>
+          <div class="faq-item__answer">
+            <p>O Essentials é apenas 4 semanas, 1 hora por semana. O Advanced é 2 horas por semana. Você já gasta mais tempo em reuniões improdutivas. Isso é um investimento em você — o ativo mais importante que você tem.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Como funciona a Sessão Diagnóstica Gratuita?
+          </summary>
+          <div class="faq-item__answer">
+            <p>É uma conversa de 45 minutos onde mapeamos seu estado atual, entendemos seus desafios específicos e definimos qual trilha é perfeita para você. Sem pressão de venda. Sem compromisso. Apenas honestidade.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Qual é a diferença entre Essentials, Advanced e Mastery?
+          </summary>
+          <div class="faq-item__answer">
+            <p><strong>Essentials</strong> é introdução (4 semanas). <strong>Advanced</strong> é transformação estrutural (8 semanas). <strong>Mastery</strong> é domínio total + transformação organizacional (12 semanas + 3 meses). Escolha depende de quanto de mudança você quer.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            E se não funcionar para mim?
+          </summary>
+          <div class="faq-item__answer">
+            <p>Você tem 7 dias de garantia 100% dinheiro de volta. Sem perguntas. Se não sentir a transformação, devolvemos cada centavo. A ciência do sistema nervoso é comprovada.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Preciso de experiência anterior em meditação ou respiração?
+          </summary>
+          <div class="faq-item__answer">
+            <p>Não. Na verdade, se você é cético sobre essas coisas, melhor ainda. O Método NERVUS não é "espiritual" — é fisiológico. É ciência pura. Você vai sentir seu corpo mudar.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Posso fazer o programa remotamente?
+          </summary>
+          <div class="faq-item__answer">
+            <p>Sim. 100% online. Você recebe as sessões via Zoom, os vídeos de prática, o app de suporte — tudo remoto. Você pode estar em qualquer lugar do mundo.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__question">
+            Como é o suporte após o programa?
+          </summary>
+          <div class="faq-item__answer">
+            <p>No Essentials, você tem acesso à comunidade. No Advanced, feedback quinzenal. No Mastery, suporte 24/7 via WhatsApp + mentoria de consolidação de 3 meses. Você nunca fica sozinho.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GUARANTEE SECTION ==================== -->
+  <section class="guarantee">
+    <div class="container container--narrow">
+      <div class="guarantee__content">
+        <div class="guarantee__icon">🛡️</div>
+        <h2 class="guarantee__title">Garantia de 7 Dias: 100% Dinheiro de Volta</h2>
+        
+        <p class="guarantee__text">
+          Você só paga se realmente funcionar para você.
+        </p>
+        
+        <p class="guarantee__text">
+          Se nos primeiros 7 dias você sentir que o Método NERVUS não é para você, devolvemos cada centavo. Sem perguntas. Sem burocracia. Sem culpa.
+        </p>
+        
+        <div class="guarantee__steps">
+          <h3 class="guarantee__steps-title">Como funciona:</h3>
+          <ol class="guarantee__list">
+            <li>Você começa o programa</li>
+            <li>Você participa das sessões e pratica as técnicas</li>
+            <li>Se em 7 dias você não sentir a transformação, avisa</li>
+            <li>Recebe 100% de volta</li>
+          </ol>
+        </div>
+        
+        <p class="guarantee__closing">
+          <strong>Por que oferecemos isso?</strong> Porque sabemos que funciona. Se você fizer o trabalho, vai sentir a diferença. E se não sentir, é justo você não pagar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== URGENCY SECTION ==================== -->
+  <section class="urgency">
+    <div class="container">
+      <h2 class="urgency__title">Vagas Limitadas — Apenas 8 Líderes Por Turma</h2>
+      <p class="urgency__text">
+        O Método NERVUS não é um programa de massa. É mentoria intensiva com atenção personalizada.
+      </p>
+      <p class="urgency__text">
+        Por isso temos apenas <strong>8 vagas por turma</strong> (especialmente no Mastery).
+      </p>
+      
+      <div class="urgency__dates">
+        <p><strong>Próxima turma começa em:</strong> 15 de junho de 2026</p>
+        <p><strong>Vagas disponíveis agora:</strong> <span class="urgency__badge">6 de 8</span></p>
+      </div>
+      
+      <p class="urgency__warning">
+        Se você esperar, pode perder sua vaga. E a próxima turma só começa em 15 de julho.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== FINAL CTA SECTION ==================== -->
+  <section class="final-cta">
+    <div class="container container--narrow">
+      <h2 class="final-cta__title">Sua Transformação Começa Agora</h2>
+      
+      <p class="final-cta__text">
+        Você não precisa carregar esse peso sozinho.
+      </p>
+      <p class="final-cta__text">
+        Você não precisa ser reativo para ser bem-sucedido.
+      </p>
+      <p class="final-cta__text">
+        Você não precisa vazio apesar de ganhar bem.
+      </p>
+      
+      <p class="final-cta__highlight">
+        <strong>O Método NERVUS existe para líderes como você.</strong>
+      </p>
+      
+      <p class="final-cta__promise">
+        Transformação em 4 semanas. Garantia de 7 dias. Sem risco.
+      </p>
+      
+      <a href="#diagnostic-session" class="cta-button cta-button--primary cta-button--large">
+        AGENDAR SESSÃO DIAGNÓSTICA GRATUITA
+      </a>
+      
+      <p class="final-cta__subtext">Descubra qual trilha é perfeita para você</p>
+      <p class="final-cta__guarantee">7 dias de garantia 100% — sem risco</p>
+      <p class="final-cta__scarcity">Vagas limitadas — reserve a sua agora</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__section">
+          <h4 class="footer__title">Método NERVUS</h4>
+          <p class="footer__description">
+            Transformação de liderança através da regulação do sistema nervoso e consciência biológica.
+          </p>
+        </div>
+        
+        <div class="footer__section">
+          <h4 class="footer__title">Contato</h4>
+          <ul class="footer__list">
+            <li><a href="mailto:geovane@auralideranca.com.br">geovane@auralideranca.com.br</a></li>
+            <li><a href="https://wa.me/5561999999999" target="_blank">WhatsApp: +55 (61) 99999-9999</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__section">
+          <h4 class="footer__title">Redes Sociais</h4>
+          <ul class="footer__list">
+            <li><a href="https://instagram.com/auralideranca" target="_blank">Instagram</a></li>
+            <li><a href="https://linkedin.com/in/geovanecarvalho" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__section">
+          <h4 class="footer__title">Legal</h4>
+          <ul class="footer__list">
+            <li><a href="#privacy">Política de Privacidade</a></li>
+            <li><a href="#terms">Termos de Uso</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          © 2026 Método NERVUS. Todos os direitos reservados.
+        </p>
+        <p class="footer__privacy-notice">
+          Seus dados são 100% confidenciais e protegidos.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', function() {
+        this.classList.toggle('faq-item--open');
+      });
+    });
+  </script>
+</body>
+</html>
